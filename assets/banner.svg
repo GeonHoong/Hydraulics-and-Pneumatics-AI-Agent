@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Hydraulics and Pneumatics AI Agent">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1e3a5f"/>
+      <stop offset="1" stop-color="#0f8a7c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="240" fill="url(#g)"/>
+  <!-- ISO-style symbols: double-acting cylinder + 4/3 valve + pump -->
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="3" stroke-linejoin="round">
+    <rect x="760" y="40" width="150" height="46"/>
+    <line x1="850" y1="40" x2="850" y2="86" stroke-width="6"/>
+    <line x1="910" y1="63" x2="1010" y2="63" stroke-width="6"/>
+    <line x1="790" y1="86" x2="790" y2="140"/>
+    <line x1="880" y1="86" x2="880" y2="140"/>
+    <rect x="760" y="140" width="40" height="40"/>
+    <rect x="800" y="140" width="40" height="40"/>
+    <rect x="840" y="140" width="40" height="40"/>
+    <path d="M806 172 L806 148 M802 152 L806 146 L810 152"/>
+    <path d="M834 148 L834 172 M830 168 L834 174 L838 168"/>
+    <line x1="780" y1="180" x2="780" y2="215"/>
+    <circle cx="1060" cy="170" r="30"/>
+    <path d="M1050 182 L1060 160 L1070 182 Z" fill="#ffffff" fill-opacity="0.22"/>
+    <line x1="1060" y1="140" x2="1060" y2="100"/>
+    <line x1="1060" y1="100" x2="1130" y2="100"/>
+    <circle cx="1130" cy="100" r="14"/>
+    <line x1="840" y1="160" x2="1060" y2="160" stroke-dasharray="6 8"/>
+  </g>
+  <text x="60" y="108" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#ffffff">Hydraulics &amp; Pneumatics</text>
+  <text x="60" y="162" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#ffffff">AI Agent</text>
+  <text x="62" y="205" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#ffffff" fill-opacity="0.85">ISO 1219 Circuit  ·  Flow Analysis  ·  Pressure Calculation</text>
+</svg>
