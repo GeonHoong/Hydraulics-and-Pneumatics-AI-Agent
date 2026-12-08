@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="./assets/banner.svg" width="100%" alt="Hydraulics and Pneumatics AI Agent" />
+    <img src="./assets/banner-pneumatic.svg" width="100%" alt="Hydraulics and Pneumatics AI Agent" />
 </div>
 
 <div align="center">
